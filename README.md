@@ -117,7 +117,7 @@ the domain registration and DNS management in a simple way.
 
 # Commercial/Closed source
 
-* [ngrok 2.0](https://ngrok.com/) - Probably the gold standard and most popular. Closed source. Lots of features, including TLS and TCP tunnels. Doesn't require root to run client.
+* [ngrok](https://ngrok.com/) - Probably the gold standard and most popular. The agent is closed source, but the SDKs for embedding tunnels directly in an application are open source (MIT/Apache-2.0): [Go](https://github.com/ngrok/ngrok-go), [Rust](https://github.com/ngrok/ngrok-rust), [Python](https://github.com/ngrok/ngrok-python), [JavaScript](https://github.com/ngrok/ngrok-javascript), [Java](https://github.com/ngrok/ngrok-java). Lots of features, including TLS and TCP tunnels. Free tier requires an account. Doesn't require root to run client.
 * [Webhook Relay](https://webhookrelay.com/tunnels/) - Hosted HTTP/TCP tunnels and webhook forwarding to private services through an outbound client. Provides stable hostnames, custom domains with automatic HTTPS, and a Kubernetes operator; an account and paid plan are required for bidirectional tunnels.
 * [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup) - Excellent free option. Nicely integrates tunneling with the rest of Cloudflare's products, which include DNS and auto HTTPS. Client [source code](https://github.com/cloudflare/cloudflared) is Apache 2.0 licensed and written in Golang.
 * [Microsoft Dev Tunnels](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/overview) - Not as useful for self-hosting (no custom domains and it shows warnings when people visit the URLs), but a solid option for dev work.
