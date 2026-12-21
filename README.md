@@ -213,6 +213,7 @@ the domain registration and DNS management in a simple way.
 * [Talk by AJ ONeal about tunneling tech](https://youtu.be/E1Q2MWGCADo)
 * [ngrok alternative: localtunnel + Caddy + Lets Encrypt](https://morph027.gitlab.io/blog/localtunnel-ngrok/)
 * [Can You Grok It - Another DIY tunnel blog post](https://0xda.de/blog/2024/04/can-you-grok-it/)
+* [WireGuard behind CGNAT: confirm it, then tunnel out through a cheap VPS](https://www.vpnsmith.com/en/blog/wireguard-behind-cgnat) - How to confirm CGNAT (WAN IP vs public IP) and the fixes that work: reverse WireGuard tunnel to a small VPS, or an overlay network.
 
 
 # Discussions
