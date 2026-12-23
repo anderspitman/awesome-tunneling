@@ -213,6 +213,7 @@ the domain registration and DNS management in a simple way.
 * [Talk by AJ ONeal about tunneling tech](https://youtu.be/E1Q2MWGCADo)
 * [ngrok alternative: localtunnel + Caddy + Lets Encrypt](https://morph027.gitlab.io/blog/localtunnel-ngrok/)
 * [Can You Grok It - Another DIY tunnel blog post](https://0xda.de/blog/2024/04/can-you-grok-it/)
+* [Tailscale Serve vs Funnel: private or public, commands and the 443/8443/10000 port limit](https://www.vpnsmith.com/en/blog/tailscale-funnel-vs-serve-2026) - Side-by-side of exposing a local service to your tailnet only (Serve) or to the public internet (Funnel), with the exact commands and a command builder.
 
 
 # Discussions
